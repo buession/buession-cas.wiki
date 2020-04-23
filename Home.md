@@ -17,8 +17,13 @@
 
 ## Maven
 
-- https://search.maven.org/search?q=g:com.buession.cas
-- https://mvnrepository.com/search?q=com.buession.cas
+- [https://search.maven.org/search?q=g:com.buession.cas](https://search.maven.org/search?q=g:com.buession.cas)
+- [https://mvnrepository.com/search?q=com.buession.cas](https://mvnrepository.com/search?q=com.buession.cas)
+
+## Documentation
+
+- 参考文档 [https://cas.buession.com/](https://cas.buession.com/)
+- API Reference [https://cas.buession.com/doc/](https://cas.buession.com/doc/)
 
 ## License
 
